@@ -12,6 +12,7 @@ Plugin 'gmarik/Vundle.vim'
 
 Plugin 'editorconfig/editorconfig-vim.git'
 Plugin 'ervandew/supertab'
+Plugin 'hashivim/vim-terraform'
 Plugin 'nvie/vim-flake8.git'
 Plugin 'pbrisbin/vim-syntax-shakespeare'
 Plugin 'rust-lang/rust.vim'
